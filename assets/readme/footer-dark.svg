@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">Sandesh Alure — thoughtful engineering, useful outcomes</title>
+  <desc id="desc">A closing Signal Garden signature with the software engineer’s name and full stack developer role.</desc>
+  <style>@media (max-width: 600px) { .meta, .role { display: none; } }</style>
+  <defs>
+    <linearGradient id="bg" x2="1"><stop stop-color="#121b2c"/><stop offset="1" stop-color="#0a0d17"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#a4b1cd" stroke-opacity=".08"/></pattern>
+    <clipPath id="round"><rect width="1200" height="210" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="210" fill="url(#bg)"/><rect width="1200" height="210" fill="url(#grid)"/>
+    <path d="M0 25H1200" stroke="#a4b1cd" stroke-opacity=".15"/>
+    <circle cx="1061" cy="105" r="72" fill="none" stroke="#83aaff" stroke-opacity=".28"/><circle cx="1061" cy="105" r="43" fill="none" stroke="#ad97ff" stroke-opacity=".4"/>
+    <path d="M1061 105C1044 84 1045 67 1060 52C1078 70 1078 88 1061 105ZM1061 105C1080 91 1095 93 1104 103C1092 118 1077 119 1061 105ZM1061 105C1041 112 1033 128 1036 145C1055 137 1064 122 1061 105Z" fill="#72dfcb" fill-opacity=".78"/>
+    <circle cx="1061" cy="105" r="5" fill="#edf2ff"/>
+    <text class="meta" x="58" y="76" fill="#72dfcb" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SIGNAL GARDEN  /  KEEP GROWING</text>
+    <text x="58" y="135" fill="#edf2ff" font-family="Arial, sans-serif" font-size="40" font-weight="700">Sandesh Alure</text>
+    <text class="role" x="60" y="176" fill="#c0cbde" font-family="Arial, sans-serif" font-size="24">Software Engineer  ·  Full Stack Developer</text>
+    <path d="M706 105H947" stroke="#72dfcb" stroke-opacity=".55"/><circle cx="706" cy="105" r="4" fill="#83aaff"/>
+  </g>
+</svg>

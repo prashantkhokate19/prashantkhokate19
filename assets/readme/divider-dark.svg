@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" role="img" aria-labelledby="title">
+  <title id="title">Signal Garden section divider</title>
+  <path d="M8 38H540Q568 38 588 38H1192" fill="none" stroke="#a4b1cd" stroke-opacity=".17"/>
+  <path d="M40 38H468Q490 38 508 38" fill="none" stroke="#83aaff" stroke-opacity=".65"/>
+  <circle cx="508" cy="38" r="5" fill="#72dfcb"/><circle cx="600" cy="38" r="19" fill="none" stroke="#ad97ff" stroke-opacity=".55"/>
+  <circle cx="600" cy="38" r="6" fill="#72dfcb"/><path d="M600 19V5M600 71V57" stroke="#83aaff" stroke-opacity=".6"/>
+  <circle cx="692" cy="38" r="5" fill="#83aaff"/><path d="M692 38H1160" stroke="#72dfcb" stroke-opacity=".5"/>
+  <path d="M600 38C578 25 574 15 579 7C594 11 601 22 600 38ZM600 38C617 21 630 19 637 24C630 38 618 43 600 38Z" fill="#72dfcb" fill-opacity=".54"/>
+</svg>

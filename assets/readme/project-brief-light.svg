@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Project details needed</title>
+  <desc id="desc">An unfinished project card drawn as a signal-garden blueprint. It asks for a verified project name, result, technology stack, and link instead of presenting portfolio template copy as a finished project.</desc>
+  <style>@media (max-width: 600px) { .meta { display: none; } .details { font-size: 34px; } }</style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#e9eef5"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#30455e" stroke-opacity=".1"/></pattern>
+    <clipPath id="round"><rect width="1000" height="280" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1000" height="280" fill="url(#bg)"/><rect width="1000" height="280" fill="url(#grid)"/>
+    <circle cx="855" cy="140" r="93" fill="none" stroke="#315f9d" stroke-opacity=".3"/>
+    <circle cx="855" cy="140" r="62" fill="none" stroke="#785ac1" stroke-opacity=".36"/>
+    <path d="M855 140V76M855 140L909 157M855 140L808 184" stroke="#167a69" stroke-width="2" stroke-opacity=".85"/>
+    <path d="M855 140C836 119 838 96 855 76C873 98 874 120 855 140ZM855 140C882 130 900 138 909 157C884 166 866 160 855 140ZM855 140C830 152 817 169 808 184C833 185 851 168 855 140Z" fill="#167a69" fill-opacity=".8"/>
+    <circle cx="855" cy="140" r="6" fill="#182334"/>
+    <path d="M47 48V232" stroke="#167a69" stroke-width="3"/>
+    <text class="meta" x="75" y="66" fill="#167a69" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">PROJECT INDEX  /  NEEDS VERIFIED DETAILS</text>
+    <text x="75" y="125" fill="#182334" font-family="Arial, sans-serif" font-size="43" font-weight="700">A real project,</text>
+    <text x="75" y="174" fill="#182334" font-family="Arial, sans-serif" font-size="43" font-weight="700">not a placeholder.</text>
+    <text class="details" x="75" y="221" fill="#45576d" font-family="Arial, sans-serif" font-size="25">Name  ·  result  ·  stack  ·  working link</text>
+  </g>
+</svg>

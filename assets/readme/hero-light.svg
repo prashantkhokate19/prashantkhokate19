@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Sandesh Alure — Software Engineer</title>
+  <desc id="desc">Signal Garden: a precise engineering grid opens into a living circuit-and-leaf motif. The banner introduces a software engineer and full stack developer who builds useful software with clarity and care.</desc>
+  <style>
+    .pulse { animation: signal 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .trace { stroke-dasharray: 14 18; animation: trace 24s linear infinite; }
+    @keyframes signal { 0%, 100% { opacity: .48; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes trace { to { stroke-dashoffset: -256; } }
+    @media (max-width: 600px) { .meta, .marker { display: none; } .role-secondary { font-size: 39px; } .value { font-size: 40px; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .trace { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf2f8"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#315f9d"/><stop offset="1" stop-color="#167a69"/></linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#30455e" stroke-opacity=".11"/></pattern>
+    <clipPath id="round"><rect width="1200" height="400" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <path d="M0 339H1200" stroke="#30455e" stroke-opacity=".13"/>
+    <path d="M605 0V400M1020 0V400" stroke="#30455e" stroke-opacity=".1"/>
+    <circle cx="945" cy="197" r="151" fill="none" stroke="#785ac1" stroke-opacity=".24"/>
+    <circle cx="945" cy="197" r="111" fill="none" stroke="#315f9d" stroke-opacity=".28"/>
+    <circle cx="945" cy="197" r="72" fill="none" stroke="#167a69" stroke-opacity=".24"/>
+    <path class="trace" d="M715 293H839Q867 293 867 265V206Q867 178 895 178H1085Q1113 178 1113 150V114" fill="none" stroke="#167a69" stroke-opacity=".72" stroke-width="2"/>
+    <path d="M945 197C924 167 922 134 943 103C967 130 968 165 945 197Z" fill="url(#leaf)"/>
+    <path d="M945 197C972 173 1004 168 1036 182C1013 207 979 214 945 197Z" fill="#785ac1" fill-opacity=".86"/>
+    <path d="M945 197C915 213 901 243 907 275C938 260 953 231 945 197Z" fill="#315f9d" fill-opacity=".88"/>
+    <path d="M945 197V283M945 197L1009 185M945 197L927 244" fill="none" stroke="#182334" stroke-opacity=".65" stroke-width="1.5"/>
+    <circle class="pulse" cx="945" cy="197" r="9" fill="#167a69"/>
+    <circle cx="715" cy="293" r="4" fill="#315f9d"/><circle cx="1113" cy="114" r="4" fill="#167a69"/>
+    <text class="meta" x="68" y="62" fill="#167a69" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">SIGNAL GARDEN  /  01</text>
+    <text x="64" y="164" fill="#182334" font-family="Arial, sans-serif" font-size="67" font-weight="700" letter-spacing="-3">Sandesh Alure</text>
+    <text x="68" y="220" fill="#315f9d" font-family="Arial, sans-serif" font-size="39" font-weight="600">Software Engineer</text>
+    <text class="role-secondary" x="68" y="267" fill="#45576d" font-family="Arial, sans-serif" font-size="31">Full Stack Developer</text>
+    <path d="M68 300H198" stroke="#167a69" stroke-width="3"/>
+    <text class="value" x="68" y="329" fill="#182334" font-family="Arial, sans-serif" font-size="25">Useful software, built with clarity and care.</text>
+    <text class="marker" x="68" y="376" fill="#516176" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">THOUGHTFUL ENGINEERING  ·  HUMAN OUTCOMES</text>
+  </g>
+</svg>

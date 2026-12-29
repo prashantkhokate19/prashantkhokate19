@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1150" role="img" aria-labelledby="title desc">
+  <title id="title">Signal Garden toolkit for small screens</title>
+  <desc id="desc">The portfolio’s unconfirmed language, frontend, backend, database, tool, and computer-science concept lists arranged as six large, readable connected panels.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf2f8"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#30455e" stroke-opacity=".1"/></pattern>
+    <clipPath id="round"><rect width="1000" height="1150" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1000" height="1150" fill="url(#bg)"/><rect width="1000" height="1150" fill="url(#grid)"/>
+    <text x="50" y="69" fill="#167a69" font-family="Arial, sans-serif" font-size="34" font-weight="700">TOOLKIT CANDIDATES · VERIFY FIRST</text>
+    <path d="M75 110V1125" stroke="#315f9d" stroke-opacity=".35" stroke-width="2"/>
+    <g fill="#ffffff" stroke="#30455e" stroke-opacity=".22">
+      <rect x="50" y="104" width="900" height="158" rx="16"/><rect x="50" y="275" width="900" height="158" rx="16"/>
+      <rect x="50" y="446" width="900" height="158" rx="16"/><rect x="50" y="617" width="900" height="158" rx="16"/>
+      <rect x="50" y="788" width="900" height="158" rx="16"/><rect x="50" y="959" width="900" height="158" rx="16"/>
+    </g>
+    <g fill="#167a69"><circle cx="78" cy="135" r="6"/><circle cx="78" cy="306" r="6"/><circle cx="78" cy="477" r="6"/><circle cx="78" cy="648" r="6"/><circle cx="78" cy="819" r="6"/><circle cx="78" cy="990" r="6"/></g>
+    <g font-family="Arial, sans-serif">
+      <text x="105" y="145" fill="#315f9d" font-size="33" font-weight="700">01  LANGUAGES</text><text x="78" y="198" fill="#182334" font-size="34">Java · Python · JavaScript</text><text x="78" y="238" fill="#45576d" font-size="34">C · C++</text>
+      <text x="105" y="316" fill="#785ac1" font-size="33" font-weight="700">02  FRONTEND</text><text x="78" y="369" fill="#182334" font-size="34">HTML5 · CSS3 · JavaScript</text><text x="78" y="409" fill="#45576d" font-size="34">React</text>
+      <text x="105" y="487" fill="#167a69" font-size="33" font-weight="700">03  BACKEND</text><text x="78" y="540" fill="#182334" font-size="34">Node.js · Express.js</text><text x="78" y="580" fill="#45576d" font-size="34">Spring Boot</text>
+      <text x="105" y="658" fill="#315f9d" font-size="33" font-weight="700">04  DATA</text><text x="78" y="711" fill="#182334" font-size="34">MySQL · MongoDB</text><text x="78" y="751" fill="#45576d" font-size="34">PostgreSQL</text>
+      <text x="105" y="829" fill="#785ac1" font-size="33" font-weight="700">05  TOOLS</text><text x="78" y="882" fill="#182334" font-size="34">Git · GitHub · VS Code</text><text x="78" y="922" fill="#45576d" font-size="34">Postman</text>
+      <text x="105" y="1000" fill="#167a69" font-size="33" font-weight="700">06  FOUNDATIONS</text><text x="78" y="1053" fill="#182334" font-size="34">Data structures · algorithms · OOP</text><text x="78" y="1093" fill="#45576d" font-size="34">DBMS · operating systems · networks</text>
+    </g>
+  </g>
+</svg>
