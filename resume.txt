@@ -1,0 +1,41 @@
+YOUR NAME
+Software Engineer | Full Stack Developer
+[City, Country] | your.name@example.com
+GitHub: https://github.com/your-username | LinkedIn: https://www.linkedin.com/in/your-profile
+
+SUMMARY
+[Write a concise 2–3 sentence summary based on your real experience, strengths, and target roles.]
+
+TECHNICAL SKILLS
+Languages: [Keep only languages you can confidently discuss]
+Frontend: [Your real frontend skills]
+Backend: [Your real backend skills]
+Databases: [Your real database skills]
+Tools: [Your real tools]
+Core concepts: [Concepts you can explain with examples]
+
+EXPERIENCE / TECHNICAL PROJECTS
+[Role or project name] | [Organization] | [Dates]
+- [Describe a real problem, your contribution, and the outcome.]
+- [Include evidence or metrics only when you can verify them.]
+- Technologies: [List tools actually used]
+
+[Role or project name] | [Organization] | [Dates]
+- [Describe your specific contribution and impact.]
+- Technologies: [List tools actually used]
+
+EDUCATION
+[Degree and field] | [University or institution] | [Graduation year]
+[Optional: relevant coursework, honors, CGPA, or percentage]
+
+CERTIFICATIONS & ACHIEVEMENTS
+[Add only verifiable certifications, awards, competition results, or accomplishments.]
+
+CODING PROFILES
+GitHub: https://github.com/your-username
+LinkedIn: https://www.linkedin.com/in/your-profile
+LeetCode: https://leetcode.com/your-username
+HackerRank: https://www.hackerrank.com/your-username
+CodeChef: https://www.codechef.com/users/your-username
+
+Before sharing, replace every bracketed field, remove sections that do not apply, verify all links, and export a polished PDF. Update the portfolio resume links to point to that PDF.
